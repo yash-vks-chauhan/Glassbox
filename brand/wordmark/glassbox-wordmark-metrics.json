@@ -1,0 +1,159 @@
+{
+  "wordmark": "GlassBox",
+  "generated": "2026-12-19",
+  "typeface": "Instrument Sans",
+  "typeface_version": "Version 1.000;gftools[0.9.28]",
+  "source_font_file": "font/InstrumentSans[wdth,wght].ttf",
+  "licence": "SIL Open Font License 1.1, no Reserved Font Name (font/OFL.txt). The SVG is outlined artwork and needs no font.",
+  "instance": {
+    "wght": 600,
+    "wdth": 100
+  },
+  "overlaps_removed": true,
+  "tracking": {
+    "em_fraction": -0.015,
+    "font_units_per_gap": -15
+  },
+  "kerning": {
+    "source": "font GPOS kerning applied via HarfBuzz, plus manual pair adjustments",
+    "pairs": [
+      {
+        "pair": "Gl",
+        "gpos_units": 0,
+        "manual_units": 0,
+        "tracking_units": -15
+      },
+      {
+        "pair": "la",
+        "gpos_units": 0,
+        "manual_units": 0,
+        "tracking_units": -15
+      },
+      {
+        "pair": "as",
+        "gpos_units": -10,
+        "manual_units": 0,
+        "tracking_units": -15
+      },
+      {
+        "pair": "ss",
+        "gpos_units": 9,
+        "manual_units": 0,
+        "tracking_units": -15
+      },
+      {
+        "pair": "sB",
+        "gpos_units": 7,
+        "manual_units": -10,
+        "tracking_units": -15
+      },
+      {
+        "pair": "Bo",
+        "gpos_units": 0,
+        "manual_units": 0,
+        "tracking_units": -15
+      },
+      {
+        "pair": "ox",
+        "gpos_units": -43,
+        "manual_units": 0,
+        "tracking_units": -15
+      }
+    ]
+  },
+  "svg_units": "font units of the instance; 1 em = units_per_em; y axis points down; origin = top-left of tight ink box",
+  "units_per_em": 1000,
+  "viewBox": [
+    0,
+    0,
+    4183,
+    740
+  ],
+  "overall_width": 4183,
+  "overall_height": 740,
+  "default_display_size_px": {
+    "width": 418.3,
+    "height": 74.0,
+    "px_per_unit": 0.1
+  },
+  "baseline_y": 730,
+  "baseline_from_bottom": 10,
+  "cap_band_y": [
+    10,
+    730
+  ],
+  "cap_height": 720,
+  "cap_height_top_y": 10,
+  "x_height": 510,
+  "x_height_top_y": 220,
+  "ascender_l_top_y": 10,
+  "ink_top_y": 0,
+  "ink_bottom_y": 740,
+  "overshoot_above_cap_units": 10,
+  "overshoot_below_baseline_units": 10,
+  "ratios": {
+    "cap_height_over_overall_height": 0.973,
+    "x_height_over_cap_height": 0.7083,
+    "overall_width_over_cap_height": 5.8097
+  },
+  "stems_units": {
+    "l_vertical_stem": 126,
+    "B_vertical_stem": 130
+  },
+  "glyph_origins_x": [
+    {
+      "glyph": "G",
+      "x": -37,
+      "ink_left": 0,
+      "ink_right": 678
+    },
+    {
+      "glyph": "l",
+      "x": 712,
+      "ink_left": 779,
+      "ink_right": 905
+    },
+    {
+      "glyph": "a",
+      "x": 957,
+      "ink_left": 997,
+      "ink_right": 1468
+    },
+    {
+      "glyph": "s",
+      "x": 1490,
+      "ink_left": 1514,
+      "ink_right": 1965
+    },
+    {
+      "glyph": "s",
+      "x": 1978,
+      "ink_left": 2002,
+      "ink_right": 2453
+    },
+    {
+      "glyph": "B",
+      "x": 2454,
+      "ink_left": 2516,
+      "ink_right": 3066
+    },
+    {
+      "glyph": "o",
+      "x": 3084,
+      "ink_left": 3111,
+      "ink_right": 3655
+    },
+    {
+      "glyph": "x",
+      "x": 3623,
+      "ink_left": 3650,
+      "ink_right": 4183
+    }
+  ],
+  "colours": {
+    "charcoal": "#1C1D1F",
+    "white": "#FFFFFF",
+    "two_tone_glass_grey": "#8A8C90"
+  },
+  "lockup_notes": "To align an icon to the cap height: icon top at cap_height_top_y and bottom at baseline_y (scale factor = desired cap height px / cap_height). Round letters overshoot those lines by the overshoot values, which is intended."
+}

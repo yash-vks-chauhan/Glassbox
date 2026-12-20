@@ -1,0 +1,5 @@
+# generated while rebuilding the brand files
+.instances/
+.specimens/
+__pycache__/
+source/blender/out/
