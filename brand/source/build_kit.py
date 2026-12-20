@@ -108,19 +108,33 @@ def build(name):
         for bg, tag in ((PAPER, "paper"), (WHITE, "white")):
             c = Image.new("RGBA", rgba.size, bg + (255,)); c.alpha_composite(rgba)
             c.convert("RGB").save(f"{d3}/glass-corner-3d-{tag}.png")
-        rgba.save(f"{d3}/glass-corner-3d-rgba.png")
+        rgba.resize((1024, 1024), Image.LANCZOS).save(f"{d3}/glass-corner-3d-rgba-1024.png")
         drgba = Image.open(f"{src}/iso_dark_rgba.png").convert("RGBA")
-        drgba.save(f"{d3}/glass-corner-3d-dark-rgba.png")
+        drgba.resize((1024, 1024), Image.LANCZOS).save(f"{d3}/glass-corner-3d-dark-rgba-1024.png")
         c = Image.new("RGBA", drgba.size, CHARCOAL + (255,)); c.alpha_composite(drgba)
         c.convert("RGB").save(f"{d3}/glass-corner-3d-dark.png")
-        light_for_tile, dark_for_tile, light_bg, dark_bg = f"{d3}/glass-corner-3d-white.png", f"{d3}/glass-corner-3d-dark.png", WHITE, CHARCOAL
+        # the floating (shadow-free) render makes a seamless white tile; publish it as well
+        float_src = os.path.join(src, "iso_light_noshadow_rgba.png")
+        light_for_tile = f"{d3}/glass-corner-3d-white.png"
+        if os.path.exists(float_src):
+            frgba = Image.open(float_src).convert("RGBA")
+            frgba.save(f"{d3}/glass-corner-3d-floating-rgba.png")
+            dfloat = os.path.join(src, "iso_dark_noshadow_rgba.png")
+            if os.path.exists(dfloat):
+                Image.open(dfloat).save(f"{d3}/glass-corner-3d-floating-dark-rgba.png")
+            c = Image.new("RGBA", frgba.size, WHITE + (255,)); c.alpha_composite(frgba)
+            light_for_tile = f"{app}/.floating-white.png"
+            c.convert("RGB").save(light_for_tile)
+        dark_for_tile, light_bg, dark_bg = f"{d3}/glass-corner-3d-dark.png", WHITE, CHARCOAL
     for f in os.listdir(d3):  # 1024 px web versions next to the 2048 masters
-        if f.endswith(".png") and "-1024" not in f:
+        if f.endswith(".png") and "-1024" not in f and "floating" not in f:
             Image.open(f"{d3}/{f}").resize((1024, 1024), Image.LANCZOS).save(f"{d3}/{f[:-4]}-1024.png")
 
     # 3. app icons from the 3D renders
     tile_from_render(dark_for_tile, tuple(dark_bg[:3]), f"{app}/app-icon.png", 1024, fill=0.66)
     tile_from_render(light_for_tile, light_bg, f"{app}/app-icon-light.png", 1024, fill=0.66, border=(226, 226, 224))
+    if light_for_tile.endswith("/.floating-white.png"):
+        os.remove(light_for_tile)
     tile_from_render(dark_for_tile, tuple(dark_bg[:3]), f"{app}/icon-square-1024.png", 1024, fill=0.62, rounded=False)
     sq = Image.open(f"{app}/icon-square-1024.png")
     for s, fname in ((512, "icon-512.png"), (192, "icon-192.png"), (180, "apple-touch-icon.png")):

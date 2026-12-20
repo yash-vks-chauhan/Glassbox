@@ -138,7 +138,8 @@ def main():
     d = (cam.location - Vector((0, 0, 0))).normalized()
     S.area_light("Axis", tuple(d * 12 + Vector((0.6, 0.6, 0.4))), energy=float(os.environ.get("AXIS", 160 if mode == "light" else 260)), size=1.2,
                  visible_glossy=True)
-    S.shadow_catcher(z=-1.0)
+    if os.environ.get("SHADOW", "1") == "1":  # SHADOW=0 for a floating object (app tiles)
+        S.shadow_catcher(z=-1.0)
     os.makedirs(out, exist_ok=True)
     tag = os.environ.get("TAG", "")
     rgba = os.path.join(out, f"{shot}_{mode}{tag}_rgba.png")
