@@ -71,7 +71,7 @@ export default function PricingPage() {
         <div className="text-[10px] font-medium uppercase tracking-[0.18em] text-muted-foreground">
           Pricing
         </div>
-        <h1 className="font-serif text-3xl font-semibold tracking-tight md:text-[42px]">
+        <h1 className="font-heading text-3xl font-semibold tracking-tight md:text-[42px]">
           Pay per seat, not per answer.
         </h1>
         <p className="text-base leading-7 text-muted-foreground md:text-[17px] md:leading-8">
@@ -111,11 +111,11 @@ function PricingCard({ tier }: { tier: Tier }) {
         </span>
       ) : null}
       <div className="space-y-2">
-        <h3 className="font-serif text-xl font-semibold tracking-tight">{tier.name}</h3>
+        <h3 className="font-heading text-xl font-semibold tracking-tight">{tier.name}</h3>
         <p className="text-sm text-muted-foreground">{tier.description}</p>
       </div>
       <div className="my-6 flex items-baseline gap-2">
-        <span className="font-serif text-4xl font-semibold tracking-tight tabular">{tier.price}</span>
+        <span className="font-heading text-4xl font-semibold tracking-tight tabular">{tier.price}</span>
         <span className="text-sm text-muted-foreground">{tier.cadence}</span>
       </div>
       <ul className="mb-6 space-y-2.5">
@@ -123,7 +123,7 @@ function PricingCard({ tier }: { tier: Tier }) {
           <li
             key={feature.label}
             className={`flex items-start gap-2.5 text-sm ${
-              feature.included ? "text-foreground" : "text-muted-foreground/70"
+              feature.included ? "text-foreground" : "text-muted-foreground line-through decoration-muted-foreground/50"
             }`}
           >
             {feature.included ? (
@@ -169,12 +169,12 @@ function FaqStrip() {
     <section className="mt-16 grid gap-2 sm:grid-cols-2">
       {faqs.map((faq) => (
         <div key={faq.q} className="rounded-lg border bg-card p-5">
-          <div className="font-serif text-base font-semibold tracking-tight">{faq.q}</div>
+          <div className="font-heading text-base font-semibold tracking-tight">{faq.q}</div>
           <p className="mt-1.5 text-sm leading-6 text-muted-foreground">{faq.a}</p>
         </div>
       ))}
       <div className="rounded-lg border border-dashed bg-card/40 p-5 sm:col-span-2">
-        <div className="font-serif text-base font-semibold tracking-tight">
+        <div className="font-heading text-base font-semibold tracking-tight">
           Have a question we didn&apos;t answer?
         </div>
         <p className="mt-1 text-sm text-muted-foreground">

@@ -3,142 +3,156 @@
 @tailwind utilities;
 
 @layer base {
+  /*
+   * GlassBox monochrome theme: white, greys and charcoal (see brand/README.md).
+   * Contrast: muted text 6.3:1 on white and 7.3:1 on the dark page; form-field borders >= 3:1.
+   */
   :root {
-    /* Ink + parchment palette — warm off-white background, deep ink-navy primary. */
-    --background: 36 28% 97%;
-    --foreground: 220 35% 11%;
+    --background: 0 0% 100%;            /* White */
+    --foreground: 220 5% 12%;           /* Charcoal #1C1D1F */
 
     --card: 0 0% 100%;
-    --card-foreground: 220 35% 11%;
+    --card-foreground: 220 5% 12%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 220 35% 11%;
+    --popover-foreground: 220 5% 12%;
 
-    --primary: 218 58% 20%;
-    --primary-foreground: 36 28% 97%;
+    --primary: 220 5% 12%;              /* charcoal buttons */
+    --primary-foreground: 0 0% 100%;
 
-    --secondary: 34 18% 92%;
-    --secondary-foreground: 220 35% 14%;
+    --secondary: 60 6% 96.7%;           /* Paper #F7F7F6 */
+    --secondary-foreground: 220 5% 12%;
 
-    --muted: 34 14% 94%;
-    --muted-foreground: 220 12% 38%;
+    --muted: 60 6% 96.7%;
+    --muted-foreground: 225 4% 38.4%;   /* #5E6066 */
 
-    --accent: 34 28% 88%;
-    --accent-foreground: 218 58% 20%;
+    --accent: 60 6% 93.3%;              /* hover and selected surfaces #EFEFED */
+    --accent-foreground: 220 5% 12%;
 
-    --destructive: 0 65% 42%;
-    --destructive-foreground: 36 28% 97%;
+    /* Errors and irreversible actions keep a restrained red: it is a warning, not a brand colour. */
+    --destructive: 0 62% 42%;
+    --destructive-foreground: 0 0% 100%;
 
-    --border: 34 14% 86%;
-    --input: 34 14% 86%;
-    --ring: 218 58% 30%;
+    --border: 60 4% 89%;                /* dividers and cards #E4E4E2 */
+    --input: 223 3% 57.5%;              /* form-field borders #8F9196, 3.15:1 */
+    --ring: 220 5% 12%;
 
     --radius: 0.625rem;
     --radius-sm: calc(var(--radius) - 4px);
     --radius-md: calc(var(--radius) - 2px);
     --radius-lg: var(--radius);
 
-    /* Semantic outcome colors — never primary, never traffic-light. */
-    --state-grounded: 175 35% 30%;       /* deep teal */
+    /*
+     * Outcome states without colour: they differ by tone here and by fill, outline and icon in the
+     * badges (components/OutcomeBadge.tsx). Flagged, which needs action, is the darkest.
+     */
+    --state-grounded: 223 3% 44.5%;            /* #6E7075 */
     --state-grounded-foreground: 0 0% 100%;
-    --state-grounded-soft: 175 30% 92%;
-    --state-grounded-soft-foreground: 175 40% 22%;
+    --state-grounded-soft: 60 6% 94.5%;        /* #F2F2F0 */
+    --state-grounded-soft-foreground: 220 5% 12%;
 
-    --state-flagged: 34 70% 42%;          /* burnt amber */
+    --state-flagged: 220 5% 12%;               /* charcoal */
     --state-flagged-foreground: 0 0% 100%;
-    --state-flagged-soft: 34 70% 92%;
-    --state-flagged-soft-foreground: 28 70% 28%;
+    --state-flagged-soft: 60 4% 91%;           /* #E9E9E7 */
+    --state-flagged-soft-foreground: 220 5% 12%;
 
-    --state-refused: 220 14% 32%;         /* ink-gray */
-    --state-refused-foreground: 0 0% 100%;
-    --state-refused-soft: 220 14% 92%;
-    --state-refused-soft-foreground: 220 18% 24%;
+    --state-refused: 220 4% 67.5%;             /* #A9ABAF */
+    --state-refused-foreground: 220 5% 12%;
+    --state-refused-soft: 0 0% 100%;
+    --state-refused-soft-foreground: 225 4% 35%;
 
-    --state-fallback: 260 25% 42%;        /* muted plum */
+    --state-fallback: 228 3% 31.6%;            /* Smoke #4E4F53 */
     --state-fallback-foreground: 0 0% 100%;
-    --state-fallback-soft: 260 30% 94%;
-    --state-fallback-soft-foreground: 260 30% 30%;
+    --state-fallback-soft: 60 6% 96.7%;
+    --state-fallback-soft-foreground: 225 3% 24%;
 
-    /* Chart palette — five non-traffic-light hues that survive side-by-side. */
-    --chart-1: 218 58% 20%;   /* ink-navy */
-    --chart-2: 175 35% 30%;   /* deep teal */
-    --chart-3: 34 70% 42%;    /* burnt amber */
-    --chart-4: 260 25% 42%;   /* muted plum */
-    --chart-5: 220 12% 55%;   /* slate */
+    /* Charts: a grey ramp, darkest first. */
+    --chart-1: 220 5% 12%;
+    --chart-2: 223 3% 44.5%;
+    --chart-3: 220 4% 67.5%;
+    --chart-4: 228 3% 31.6%;
+    --chart-5: 210 3% 83%;
 
-    --sidebar: 36 30% 96%;
-    --sidebar-foreground: 220 35% 11%;
-    --sidebar-primary: 218 58% 20%;
-    --sidebar-primary-foreground: 36 28% 97%;
-    --sidebar-accent: 34 22% 90%;
-    --sidebar-accent-foreground: 218 58% 20%;
-    --sidebar-border: 34 14% 84%;
-    --sidebar-ring: 218 58% 30%;
+    --sidebar: 60 6% 96.7%;
+    --sidebar-foreground: 220 5% 12%;
+    --sidebar-primary: 220 5% 12%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 60 4.5% 91.4%;          /* active item #EAEAE8 */
+    --sidebar-accent-foreground: 220 5% 12%;
+    --sidebar-border: 60 4% 89%;
+    --sidebar-ring: 220 5% 12%;
+
+    /* The Glass Corner mark, as used by components/brand/LogoMark.tsx */
+    --mark-body: 220 5% 12%;                   /* Charcoal box */
+    --mark-glass: 210 3% 83%;                  /* Frost glass corner */
   }
 
   .dark {
-    --background: 220 28% 7%;
-    --foreground: 36 22% 94%;
+    --background: 210 5% 8.2%;          /* #141516 */
+    --foreground: 60 4% 94.7%;          /* #F2F2F1 */
 
-    --card: 220 24% 10%;
-    --card-foreground: 36 22% 94%;
+    --card: 220 5% 11.6%;               /* Charcoal #1C1D1F */
+    --card-foreground: 60 4% 94.7%;
 
-    --popover: 220 24% 10%;
-    --popover-foreground: 36 22% 94%;
+    --popover: 220 5% 11.6%;
+    --popover-foreground: 60 4% 94.7%;
 
-    --primary: 218 70% 78%;
-    --primary-foreground: 220 28% 7%;
+    --primary: 60 4% 94.7%;             /* light buttons on dark */
+    --primary-foreground: 220 5% 12%;
 
-    --secondary: 220 18% 16%;
-    --secondary-foreground: 36 22% 94%;
+    --secondary: 225 5% 15.7%;          /* #26272A */
+    --secondary-foreground: 60 4% 94.7%;
 
-    --muted: 220 18% 16%;
-    --muted-foreground: 36 12% 70%;
+    --muted: 225 5% 15.7%;
+    --muted-foreground: 220 3% 64.7%;   /* #A2A4A8 */
 
-    --accent: 220 22% 20%;
-    --accent-foreground: 218 70% 78%;
+    --accent: 225 5% 15.7%;
+    --accent-foreground: 60 4% 94.7%;
 
-    --destructive: 0 58% 52%;
-    --destructive-foreground: 36 28% 97%;
+    --destructive: 0 55% 55%;
+    --destructive-foreground: 0 0% 100%;
 
-    --border: 220 18% 18%;
-    --input: 220 18% 18%;
-    --ring: 218 70% 78%;
+    --border: 228 5% 19%;               /* #2E2F33 */
+    --input: 223 3% 42.9%;              /* #6A6C71, 3.2:1 on cards */
+    --ring: 60 4% 94.7%;
 
-    --state-grounded: 175 40% 62%;
-    --state-grounded-foreground: 220 28% 7%;
-    --state-grounded-soft: 175 30% 18%;
-    --state-grounded-soft-foreground: 175 50% 75%;
+    --state-grounded: 220 3% 64.7%;
+    --state-grounded-foreground: 220 5% 12%;
+    --state-grounded-soft: 225 5% 15.7%;
+    --state-grounded-soft-foreground: 60 4% 90%;
 
-    --state-flagged: 34 80% 64%;
-    --state-flagged-foreground: 220 28% 7%;
-    --state-flagged-soft: 34 50% 18%;
-    --state-flagged-soft-foreground: 34 80% 78%;
+    --state-flagged: 60 4% 94.7%;
+    --state-flagged-foreground: 220 5% 12%;
+    --state-flagged-soft: 228 5% 19%;
+    --state-flagged-soft-foreground: 60 4% 94.7%;
 
-    --state-refused: 220 12% 70%;
-    --state-refused-foreground: 220 28% 7%;
-    --state-refused-soft: 220 18% 18%;
-    --state-refused-soft-foreground: 220 14% 78%;
+    --state-refused: 223 4% 37.5%;      /* #5C5E63 */
+    --state-refused-foreground: 60 4% 94.7%;
+    --state-refused-soft: 220 5% 11.6%;
+    --state-refused-soft-foreground: 220 3% 64.7%;
 
-    --state-fallback: 260 45% 75%;
-    --state-fallback-foreground: 220 28% 7%;
-    --state-fallback-soft: 260 30% 20%;
-    --state-fallback-soft-foreground: 260 50% 82%;
+    --state-fallback: 220 3% 55.3%;     /* Steel */
+    --state-fallback-foreground: 220 5% 12%;
+    --state-fallback-soft: 225 5% 15.7%;
+    --state-fallback-soft-foreground: 60 4% 85%;
 
-    --chart-1: 218 70% 78%;
-    --chart-2: 175 55% 60%;
-    --chart-3: 34 80% 64%;
-    --chart-4: 260 45% 75%;
-    --chart-5: 220 12% 65%;
+    --chart-1: 60 4% 94.7%;
+    --chart-2: 220 3% 64.7%;
+    --chart-3: 223 4% 37.5%;
+    --chart-4: 220 3% 55.3%;
+    --chart-5: 228 3% 31.6%;
 
-    --sidebar: 220 26% 9%;
-    --sidebar-foreground: 36 22% 94%;
-    --sidebar-primary: 218 70% 78%;
-    --sidebar-primary-foreground: 220 28% 7%;
-    --sidebar-accent: 220 22% 16%;
-    --sidebar-accent-foreground: 218 70% 78%;
-    --sidebar-border: 220 18% 18%;
-    --sidebar-ring: 218 70% 78%;
+    --sidebar: 220 6% 10%;              /* #18191B */
+    --sidebar-foreground: 60 4% 94.7%;
+    --sidebar-primary: 60 4% 94.7%;
+    --sidebar-primary-foreground: 220 5% 12%;
+    --sidebar-accent: 225 5% 15.7%;
+    --sidebar-accent-foreground: 60 4% 94.7%;
+    --sidebar-border: 228 5% 19%;
+    --sidebar-ring: 60 4% 94.7%;
+
+    --mark-body: 0 0% 100%;             /* White box */
+    --mark-glass: 228 3% 31.6%;         /* Smoke glass corner */
   }
 
   * {
@@ -162,25 +176,13 @@
   }
 
   ::selection {
-    background: hsl(var(--accent));
-    color: hsl(var(--accent-foreground));
+    background: hsl(210 3% 83%);
+    color: hsl(220 5% 12%);
   }
 
-  /* Subtle parchment grain — reads as paper at distance, vanishes up close. */
-  body::before {
-    content: "";
-    position: fixed;
-    inset: 0;
-    pointer-events: none;
-    z-index: 0;
-    opacity: 0.5;
-    background-image: radial-gradient(hsl(34 22% 88% / 0.5) 1px, transparent 1px);
-    background-size: 22px 22px;
-  }
-
-  .dark body::before {
-    opacity: 0.25;
-    background-image: radial-gradient(hsl(220 14% 22% / 0.6) 1px, transparent 1px);
+  .dark ::selection {
+    background: hsl(228 3% 31.6%);
+    color: hsl(0 0% 100%);
   }
 
   /* Numerals tabular by default — finance figures should align. */
@@ -190,29 +192,32 @@
 }
 
 @layer components {
+  /* Chips and notices that carry an outcome. Shape and weight differ, not hue. */
   .state-grounded {
     background: hsl(var(--state-grounded-soft));
     color: hsl(var(--state-grounded-soft-foreground));
-    border-color: hsl(var(--state-grounded) / 0.3);
+    border-color: hsl(var(--border));
   }
   .state-flagged {
     background: hsl(var(--state-flagged-soft));
     color: hsl(var(--state-flagged-soft-foreground));
-    border-color: hsl(var(--state-flagged) / 0.3);
+    border-color: hsl(var(--state-flagged));
   }
   .state-refused {
     background: hsl(var(--state-refused-soft));
     color: hsl(var(--state-refused-soft-foreground));
-    border-color: hsl(var(--state-refused) / 0.3);
+    border-color: hsl(var(--state-refused));
+    border-style: dashed;
   }
   .state-fallback {
     background: hsl(var(--state-fallback-soft));
     color: hsl(var(--state-fallback-soft-foreground));
-    border-color: hsl(var(--state-fallback) / 0.3);
+    border-color: hsl(var(--state-fallback));
+    border-style: dotted;
   }
 
   .border-state-grounded { border-color: hsl(var(--state-grounded)); }
   .border-state-flagged { border-color: hsl(var(--state-flagged)); }
-  .border-state-refused { border-color: hsl(var(--state-refused)); }
-  .border-state-fallback { border-color: hsl(var(--state-fallback)); }
+  .border-state-refused { border-color: hsl(var(--state-refused)); border-style: dashed; }
+  .border-state-fallback { border-color: hsl(var(--state-fallback)); border-style: dotted; }
 }

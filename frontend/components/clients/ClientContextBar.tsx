@@ -43,7 +43,7 @@ export function ClientContextBar({ client, openFlagCount = 0, activeTab = "overv
           </span>
           <div className="min-w-0">
             <div className="flex items-center gap-2">
-              <span className="truncate font-serif text-base font-semibold tracking-tight">
+              <span className="truncate font-heading text-base font-semibold tracking-tight">
                 {client.displayName}
               </span>
               <span

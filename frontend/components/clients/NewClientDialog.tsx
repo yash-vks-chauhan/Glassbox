@@ -180,7 +180,7 @@ export function NewClientDialog({ trigger, onCreated }: Props) {
         className="flex w-full max-w-[480px] flex-col gap-0 p-0 sm:max-w-[480px]"
       >
         <SheetHeader className="border-b px-5 py-4">
-          <SheetTitle className="font-serif text-lg font-semibold tracking-tight">
+          <SheetTitle className="font-heading text-lg font-semibold tracking-tight">
             Add a client to the roster
           </SheetTitle>
           <SheetDescription>

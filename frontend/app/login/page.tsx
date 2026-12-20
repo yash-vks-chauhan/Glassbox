@@ -3,7 +3,7 @@
 import { FormEvent, Suspense, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import Link from "next/link";
-import { ArrowRight, Loader2, ScanSearch, ShieldAlert } from "lucide-react";
+import { ArrowRight, Loader2, ShieldAlert } from "lucide-react";
 import { toast } from "sonner";
 
 import { DemoAccess } from "@/components/auth/DemoAccess";
@@ -12,6 +12,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { ApiError, MfaRequiredError } from "@/lib/api";
 import { useAuth } from "@/lib/auth-context";
+import { Logotype } from "@/components/brand/Logotype";
 
 function safeRedirect(target: string | null): string {
   // Only honor in-app paths under /app to stop ?next= open-redirects.
@@ -104,16 +105,10 @@ function LoginInner() {
       />
       <div className="w-full max-w-md rounded-xl border bg-card p-8 shadow-md">
         <Link href="/" className="mb-6 flex items-center gap-2.5">
-          <span
-            className="flex h-7 w-7 items-center justify-center rounded-md text-primary-foreground"
-            style={{ background: "hsl(var(--primary))" }}
-          >
-            <ScanSearch className="h-3.5 w-3.5" />
-          </span>
-          <span className="font-serif text-[15px] font-semibold tracking-tight">GlassBox</span>
+          <Logotype className="h-[22px]" />
         </Link>
 
-        <h1 className="font-serif text-2xl font-semibold tracking-tight">
+        <h1 className="font-heading text-2xl font-semibold tracking-tight">
           Sign in
         </h1>
         <p className="mt-1 text-sm text-muted-foreground">

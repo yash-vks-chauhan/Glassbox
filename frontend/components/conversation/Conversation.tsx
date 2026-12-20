@@ -26,6 +26,7 @@ import { EvidencePanel } from "@/components/conversation/EvidencePanel";
 import type { CitationRef } from "@/components/conversation/InlineCitation";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
+import { LogoMark } from "@/components/brand/LogoMark";
 
 type Message = {
   id: string;
@@ -582,10 +583,8 @@ function describeAskError(err: unknown): { title: string; message: string } {
 function EmptyState({ clientName }: { clientName: string }) {
   return (
     <div className="rounded-xl border border-dashed bg-card/40 p-8 text-center">
-      <div className="mx-auto mb-4 flex h-10 w-10 items-center justify-center rounded-lg bg-secondary text-primary">
-        <ScanSearch className="h-5 w-5" />
-      </div>
-      <h2 className="font-serif text-[18px] font-semibold tracking-tight">
+      <LogoMark size={48} className="mx-auto mb-4" title="" />
+      <h2 className="font-heading text-[18px] font-semibold tracking-tight">
         Ask anything within {clientName}&apos;s mandate.
       </h2>
       <p className="mx-auto mt-2 max-w-md text-sm leading-6 text-muted-foreground">

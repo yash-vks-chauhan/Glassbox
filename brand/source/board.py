@@ -73,8 +73,8 @@ h1 {{ font-size: 13px; letter-spacing: .16em; text-transform: uppercase; margin:
   <div class="card white"><span class="tag">Logotype</span><img src="{uri("logotype/glassbox-logotype-charcoal.svg")}"></div>
   <div class="card dark"><span class="tag">Logotype, reversed</span><img src="{uri("logotype/glassbox-logotype-white.svg")}"></div>
 </div>
-{mark_section("three-panes", "Three Panes", "Primary mark. Three panes of glass: where two overlap the box's edges appear, where all three overlap the core appears. An answer exists only where the sources agree.", "mark/three-panes/3d/three-panes-3d-paper-1024.png", "mark/three-panes/3d/three-panes-3d-dark-1024.png")}
-{mark_section("glass-corner", "The Glass Corner", "Alternate mark. A solid box whose corner facing you is clear glass; the edges run on through it. Nothing is cut away: you can see in.", "mark/glass-corner/3d/glass-corner-3d-floating-rgba.png", "mark/glass-corner/3d/glass-corner-3d-floating-dark-rgba.png")}
+{mark_section("glass-corner", "The Glass Corner", "Primary mark. A solid box whose corner facing you is clear glass; the edges run on through it. Nothing is cut away: you can see in.", "mark/glass-corner/3d/glass-corner-3d-floating-rgba.png", "mark/glass-corner/3d/glass-corner-3d-floating-dark-rgba.png")}
+{mark_section("three-panes", "Three Panes", "Alternate mark. Three panes of glass: where two overlap the box's edges appear, where all three overlap the core appears. An answer exists only where the sources agree.", "mark/three-panes/3d/three-panes-3d-paper-1024.png", "mark/three-panes/3d/three-panes-3d-dark-1024.png")}
 <div class="l3d">
   <div class="card paper"><span class="tag">3D logotype</span><img src="{uri("logotype-3d/glassbox-logotype-3d-paper.png")}"></div>
   <div class="card dark"><span class="tag">3D logotype, glass and solid</span><img src="{uri("logotype-3d/glassbox-logotype-3d-glass-and-solid-dark.png")}"></div>

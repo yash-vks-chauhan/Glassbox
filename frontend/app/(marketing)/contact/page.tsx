@@ -64,7 +64,7 @@ export default function ContactPage() {
           <div className="text-[10px] font-medium uppercase tracking-[0.18em] text-muted-foreground">
             Contact
           </div>
-          <h1 className="font-serif text-3xl font-semibold tracking-tight md:text-[42px]">
+          <h1 className="font-heading text-3xl font-semibold tracking-tight md:text-[42px]">
             Book a 20-minute walkthrough.
           </h1>
           <p className="max-w-lg text-base leading-7 text-muted-foreground md:text-[17px] md:leading-8">
@@ -99,7 +99,7 @@ export default function ContactPage() {
               >
                 <BadgeCheck className="h-3 w-3" /> Request received
               </span>
-              <h2 className="font-serif text-xl font-semibold tracking-tight">
+              <h2 className="font-heading text-xl font-semibold tracking-tight">
                 Thanks — your request is logged.
               </h2>
               <p className="text-sm text-muted-foreground">
@@ -116,7 +116,7 @@ export default function ContactPage() {
             </div>
           ) : (
             <form onSubmit={onSubmit} className="space-y-4">
-              <h2 className="font-serif text-xl font-semibold tracking-tight">
+              <h2 className="font-heading text-xl font-semibold tracking-tight">
                 Tell us about your team
               </h2>
               <div className="grid gap-3 sm:grid-cols-2">

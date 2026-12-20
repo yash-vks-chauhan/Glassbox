@@ -63,14 +63,17 @@ const config: Config = {
           "soft-foreground": "hsl(var(--state-fallback-soft-foreground))",
         },
       },
+      // shadcn components use focus-visible:ring-3; Tailwind 3 has no 3px ring width by default.
+      ringWidth: { 3: "3px" },
       borderRadius: {
         lg: "var(--radius)",
         md: "calc(var(--radius) - 2px)",
         sm: "calc(var(--radius) - 4px)",
       },
       fontFamily: {
-        heading: ["var(--font-heading)", "Inter", "ui-sans-serif", "system-ui", "sans-serif"],
-        serif: ["var(--font-serif)", "Source Serif Pro", "ui-serif", "Georgia", "serif"],
+        heading: ["var(--font-heading)", "var(--font-sans)", "ui-sans-serif", "system-ui", "sans-serif"],
+        // Headings used to be set in a serif; the monochrome theme sets them in Instrument Sans.
+        serif: ["var(--font-heading)", "var(--font-sans)", "ui-sans-serif", "system-ui", "sans-serif"],
         mono: ["var(--font-mono)", "ui-monospace", "SFMono-Regular", "Menlo", "monospace"],
       },
       keyframes: {

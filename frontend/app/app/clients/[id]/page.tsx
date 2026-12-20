@@ -89,7 +89,7 @@ export default function ClientDetailPage({ params }: { params: Promise<{ id: str
       <ClientContextBar client={client} openFlagCount={stats?.flagged ?? 0} activeTab="overview" />
       <div className="mx-auto max-w-[1480px] px-5 py-6 lg:px-8 lg:py-8">
         <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
-          <h2 className="font-serif text-xl font-semibold tracking-tight">Overview</h2>
+          <h2 className="font-heading text-xl font-semibold tracking-tight">Overview</h2>
           <ButtonLink href={`/app/clients/${client.id}/ask`} className="h-9 gap-1.5 rounded-md">
             <MessageSquarePlus className="h-3.5 w-3.5" />
             New conversation
@@ -256,7 +256,7 @@ function Kpi({
     <div className="rounded-xl border bg-card p-3">
       <div className="text-[10px] uppercase tracking-[0.14em] text-muted-foreground">{label}</div>
       <div className="mt-1 flex items-baseline gap-2">
-        <span className="font-serif text-2xl font-semibold tabular">{value}</span>
+        <span className="font-heading text-2xl font-semibold tabular">{value}</span>
         {tone ? (
           <span
             className="h-1.5 w-1.5 rounded-full"

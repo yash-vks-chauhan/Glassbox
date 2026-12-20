@@ -137,7 +137,7 @@ export default function InsightsPage() {
               Governance posture
             </div>
             <div className="mt-1.5 flex items-baseline gap-3">
-              <span className="font-serif text-4xl font-semibold tabular tracking-tight">
+              <span className="font-heading text-4xl font-semibold tabular tracking-tight">
                 {headline ? `${headline.ok} / ${headline.total}` : "—"}
               </span>
               <span className="text-sm text-muted-foreground">targets met</span>
@@ -181,7 +181,7 @@ export default function InsightsPage() {
               </div>
 
               <div className="mt-3 flex items-baseline gap-3">
-                <span className="font-serif text-3xl font-semibold tabular tracking-tight">
+                <span className="font-heading text-3xl font-semibold tabular tracking-tight">
                   {value === null ? "—" : `${Math.round(value * 100)}%`}
                 </span>
                 <span className="text-xs text-muted-foreground">
@@ -236,7 +236,7 @@ export default function InsightsPage() {
               <div className="text-[10px] uppercase tracking-[0.14em] text-muted-foreground">
                 Decision volume — last {TREND_DAYS} days
               </div>
-              <div className="font-serif text-base font-semibold tracking-tight">
+              <div className="font-heading text-base font-semibold tracking-tight">
                 {volumeTotal} total
               </div>
             </div>
@@ -288,7 +288,7 @@ export default function InsightsPage() {
             <div className="text-[10px] uppercase tracking-[0.14em] text-muted-foreground">
               Outcome mix
             </div>
-            <div className="font-serif text-base font-semibold tracking-tight">All decisions</div>
+            <div className="font-heading text-base font-semibold tracking-tight">All decisions</div>
           </div>
           <OutcomeMixBars counts={metrics?.outcome_counts ?? null} />
         </div>

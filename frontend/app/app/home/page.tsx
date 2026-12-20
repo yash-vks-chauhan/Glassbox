@@ -312,7 +312,7 @@ function KpiCard({
         <Icon className="h-4 w-4 text-muted-foreground/80 transition-colors group-hover:text-foreground" />
       </div>
       <div className="flex items-baseline justify-between">
-        <span className="font-serif text-3xl font-semibold tabular tracking-tight">{value}</span>
+        <span className="font-heading text-3xl font-semibold tabular tracking-tight">{value}</span>
         <ArrowUpRight className="h-4 w-4 text-muted-foreground/0 transition-colors group-hover:text-foreground" />
       </div>
       {hint ? <div className="mt-1.5 text-xs text-muted-foreground">{hint}</div> : null}

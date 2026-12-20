@@ -242,7 +242,7 @@ function ReviewDecision({ id }: { id: string }) {
           <div className="text-[10px] uppercase tracking-[0.18em] text-muted-foreground">
             Reviewing decision
           </div>
-          <h1 className="font-serif text-xl font-semibold tracking-tight">{audit.question}</h1>
+          <h1 className="font-heading text-xl font-semibold tracking-tight">{audit.question}</h1>
           <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-muted-foreground">
             <span>{new Date(audit.created_at).toLocaleString()}</span>
             <span>·</span>

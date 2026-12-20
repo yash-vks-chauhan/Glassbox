@@ -17,7 +17,7 @@ export function ClientMissingState({ id }: { id: string }) {
         >
           <SearchX className="h-5 w-5" />
         </div>
-        <h1 className="font-serif text-2xl font-semibold tracking-tight">
+        <h1 className="font-heading text-2xl font-semibold tracking-tight">
           No client with ID <span className="font-mono">{id}</span>
         </h1>
         <p className="mx-auto mt-2 max-w-md text-sm leading-6 text-muted-foreground">

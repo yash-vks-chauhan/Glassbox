@@ -72,7 +72,7 @@ export default function LibraryDocumentPage({
             {doc.shared ? "Shared with all workspaces" : "This workspace only"}
           </span>
         </div>
-        <h1 className="font-serif text-2xl font-semibold tracking-tight">{doc.title}</h1>
+        <h1 className="font-heading text-2xl font-semibold tracking-tight">{doc.title}</h1>
         <div className="flex flex-wrap gap-x-3 gap-y-1 text-xs text-muted-foreground">
           <span>Version {doc.version ?? "—"}</span>
           <span>·</span>
@@ -152,7 +152,7 @@ function MarkdownBody({ text }: { text: string }) {
             <h2
               key={index}
               className={cn(
-                "font-serif font-semibold tracking-tight",
+                "font-heading font-semibold tracking-tight",
                 level === 1 ? "text-lg" : "text-base",
               )}
             >

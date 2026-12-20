@@ -1,9 +1,10 @@
 import type { ReactNode } from "react";
 import Link from "next/link";
-import { ArrowUpRight, ScanSearch } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 
 import { ButtonLink } from "@/components/ButtonLink";
 import { ThemeToggle } from "@/components/ThemeToggle";
+import { Logotype } from "@/components/brand/Logotype";
 
 export default function MarketingLayout({ children }: { children: ReactNode }) {
   return (
@@ -11,15 +12,7 @@ export default function MarketingLayout({ children }: { children: ReactNode }) {
       <header className="sticky top-0 z-30 border-b border-border/70 bg-background/70 backdrop-blur supports-[backdrop-filter]:bg-background/50">
         <div className="mx-auto flex h-14 max-w-[1240px] items-center justify-between gap-6 px-5 lg:px-8">
           <Link href="/" className="flex items-center gap-2.5">
-            <span
-              className="flex h-7 w-7 items-center justify-center rounded-md text-primary-foreground"
-              style={{ background: "hsl(var(--primary))" }}
-            >
-              <ScanSearch className="h-3.5 w-3.5" />
-            </span>
-            <span className="font-serif text-[15px] font-semibold tracking-tight">
-              GlassBox
-            </span>
+            <Logotype className="h-[22px]" />
           </Link>
           <nav className="hidden items-center gap-6 text-sm md:flex">
             <Link href="/#how" className="text-muted-foreground hover:text-foreground">
@@ -57,13 +50,7 @@ export default function MarketingLayout({ children }: { children: ReactNode }) {
         <div className="mx-auto grid max-w-[1240px] gap-8 px-5 py-10 md:grid-cols-[1.4fr_1fr_1fr_1fr] lg:px-8">
           <div>
             <div className="flex items-center gap-2.5">
-              <span
-                className="flex h-7 w-7 items-center justify-center rounded-md text-primary-foreground"
-                style={{ background: "hsl(var(--primary))" }}
-              >
-                <ScanSearch className="h-3.5 w-3.5" />
-              </span>
-              <span className="font-serif text-[15px] font-semibold tracking-tight">GlassBox</span>
+              <Logotype className="h-[22px]" />
             </div>
             <p className="mt-3 max-w-xs text-sm text-muted-foreground">
               Audit-grade AI for wealth-advisory teams. Citations on every answer, replay on every decision.

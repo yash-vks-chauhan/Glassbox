@@ -37,7 +37,7 @@ function Hero() {
             Built for EU AI Act Art. 12, MiFID II suitability, FINMA 2023/1
           </div>
 
-          <h1 className="font-serif text-[40px] font-semibold leading-[1.05] tracking-tight text-foreground md:text-[56px] md:leading-[1.05]">
+          <h1 className="font-heading text-[40px] font-semibold leading-[1.05] tracking-tight text-foreground md:text-[56px] md:leading-[1.05]">
             Make every AI answer{" "}
             <span className="italic text-primary">defensible</span> to a regulator —
             without slowing your advisors down.
@@ -211,7 +211,7 @@ function Pillars() {
             <div className="text-[10px] font-medium uppercase tracking-[0.18em] text-muted-foreground">
               Four controls, always on
             </div>
-            <h2 className="font-serif text-3xl font-semibold tracking-tight md:text-4xl">
+            <h2 className="font-heading text-3xl font-semibold tracking-tight md:text-4xl">
               Not a smarter AI. A defensible one.
             </h2>
             <p className="text-base leading-7 text-muted-foreground md:text-[17px] md:leading-8">
@@ -239,7 +239,7 @@ function Pillars() {
                 >
                   <Icon className="h-4 w-4" />
                 </div>
-                <h3 className="font-serif text-[17px] font-semibold tracking-tight">{item.title}</h3>
+                <h3 className="font-heading text-[17px] font-semibold tracking-tight">{item.title}</h3>
                 <p className="mt-2 text-sm leading-6 text-muted-foreground">{item.body}</p>
               </div>
             );
@@ -280,7 +280,7 @@ function HowItWorks() {
           <div className="text-[10px] font-medium uppercase tracking-[0.18em] text-muted-foreground">
             How it works
           </div>
-          <h2 className="font-serif text-3xl font-semibold tracking-tight md:text-4xl">
+          <h2 className="font-heading text-3xl font-semibold tracking-tight md:text-4xl">
             One pipeline. Four checkpoints. Zero unauditable answers.
           </h2>
         </div>
@@ -291,7 +291,7 @@ function HowItWorks() {
                 <span className="font-mono text-[11px] text-muted-foreground">{step.n}</span>
                 <LineChart className="h-3.5 w-3.5 text-muted-foreground" />
               </div>
-              <h3 className="font-serif text-base font-semibold leading-snug tracking-tight">
+              <h3 className="font-heading text-base font-semibold leading-snug tracking-tight">
                 {step.title}
               </h3>
               <p className="mt-2 text-sm leading-6 text-muted-foreground">{step.body}</p>
@@ -338,7 +338,7 @@ function CompareSection() {
           <div className="text-[10px] font-medium uppercase tracking-[0.18em] text-muted-foreground">
             Without GlassBox vs. with
           </div>
-          <h2 className="font-serif text-3xl font-semibold tracking-tight md:text-4xl">
+          <h2 className="font-heading text-3xl font-semibold tracking-tight md:text-4xl">
             The difference shows up at audit time.
           </h2>
         </div>
@@ -374,7 +374,7 @@ function CtaSection() {
     <section className="relative overflow-hidden">
       <div className="absolute inset-0 -z-10 [background:radial-gradient(50%_60%_at_50%_30%,hsl(var(--primary)/0.08),transparent)]" />
       <div className="mx-auto max-w-[1240px] px-5 py-20 text-center lg:px-8 lg:py-28">
-        <h2 className="mx-auto max-w-2xl font-serif text-3xl font-semibold tracking-tight md:text-[42px]">
+        <h2 className="mx-auto max-w-2xl font-heading text-3xl font-semibold tracking-tight md:text-[42px]">
           Turn AI-assisted advice into a documented control.
         </h2>
         <p className="mx-auto mt-4 max-w-xl text-base text-muted-foreground md:text-[17px]">

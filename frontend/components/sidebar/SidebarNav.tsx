@@ -12,7 +12,6 @@ import {
   Home,
   LayoutGrid,
   LineChart,
-  ScanSearch,
   Users,
   type LucideIcon,
 } from "lucide-react";
@@ -21,6 +20,7 @@ import { cn } from "@/lib/utils";
 import { hasAtLeastRole, useAuth, type AuthUser } from "@/lib/auth-context";
 import { getAskRuntimeStatus, getMetrics, type AskRuntimeStatus } from "@/lib/api";
 import { targetsMet } from "@/lib/governance";
+import { Logotype } from "@/components/brand/Logotype";
 
 type NavItem = {
   href: string;
@@ -94,7 +94,7 @@ export function SidebarNav() {
     <nav className="flex min-h-0 flex-1 flex-col gap-5 overflow-y-auto px-2">
       {(Object.keys(grouped) as NavItem["group"][]).map((group) => (
         <div key={group} className="space-y-1">
-          <div className="px-2 text-[10px] font-medium uppercase tracking-[0.14em] text-muted-foreground/80">
+          <div className="px-2 text-[10px] font-medium uppercase tracking-[0.14em] text-muted-foreground">
             {GROUP_LABELS[group]}
           </div>
           <ul className="space-y-0.5">
@@ -174,21 +174,9 @@ export function SidebarBrand() {
   const tenant = user?.tenant_name || user?.tenant_slug || "Audit-grade AI";
   return (
     <div className="px-3 pb-4 pt-4">
-      <Link href="/app/home" className="flex items-center gap-2.5">
-        <span
-          className="flex h-7 w-7 items-center justify-center rounded-md text-primary-foreground"
-          style={{ background: "hsl(var(--primary))" }}
-        >
-          <ScanSearch className="h-3.5 w-3.5" />
-        </span>
-        <div className="flex flex-col">
-          <span className="font-serif text-[15px] font-semibold tracking-tight leading-none">
-            GlassBox
-          </span>
-          <span className="mt-0.5 text-[10px] uppercase tracking-[0.14em] text-muted-foreground">
-            {tenant}
-          </span>
-        </div>
+      <Link href="/app/home" className="flex flex-col gap-1.5">
+        <Logotype className="h-[20px] self-start" />
+        <span className="text-[10px] uppercase tracking-[0.14em] text-muted-foreground">{tenant}</span>
       </Link>
       {user ? (
         <div className="mt-3 flex items-center gap-2 rounded-md border border-sidebar-border/60 bg-sidebar/80 px-2 py-1.5 text-[11px]">

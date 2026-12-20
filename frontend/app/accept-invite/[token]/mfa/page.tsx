@@ -3,7 +3,7 @@
 import { FormEvent, use, useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { ArrowRight, Loader2, ScanSearch, ShieldCheck } from "lucide-react";
+import { ArrowRight, Loader2, ShieldCheck } from "lucide-react";
 import { QRCodeSVG } from "qrcode.react";
 import { toast } from "sonner";
 
@@ -15,6 +15,7 @@ import { useAuth } from "@/lib/auth-context";
 import { useBrowserStorage, writeBrowserStorage } from "@/lib/use-browser-storage";
 import { useIsClient } from "@/lib/use-is-client";
 import { useNow } from "@/lib/use-now";
+import { Logotype } from "@/components/brand/Logotype";
 
 type PendingMfa = {
   mfa_setup_token: string;
@@ -109,13 +110,7 @@ export default function AcceptInviteMfaPage({
     <div className="relative flex min-h-screen items-center justify-center px-5 py-10">
       <div className="w-full max-w-md rounded-xl border bg-card p-8 shadow-md">
         <Link href="/" className="mb-6 flex items-center gap-2.5">
-          <span
-            className="flex h-7 w-7 items-center justify-center rounded-md text-primary-foreground"
-            style={{ background: "hsl(var(--primary))" }}
-          >
-            <ScanSearch className="h-3.5 w-3.5" />
-          </span>
-          <span className="font-serif text-[15px] font-semibold tracking-tight">GlassBox</span>
+          <Logotype className="h-[22px]" />
         </Link>
 
         {recovery ? (
@@ -142,7 +137,7 @@ export default function AcceptInviteMfaPage({
           </div>
         ) : (
           <>
-            <h1 className="font-serif text-2xl font-semibold tracking-tight">
+            <h1 className="font-heading text-2xl font-semibold tracking-tight">
               Set up two-factor
             </h1>
             <p className="mt-1 text-sm text-muted-foreground">

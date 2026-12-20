@@ -3,7 +3,7 @@
 import { FormEvent, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { ArrowRight, Loader2, ScanSearch, ShieldCheck } from "lucide-react";
+import { ArrowRight, Loader2, ShieldCheck } from "lucide-react";
 import { QRCodeSVG } from "qrcode.react";
 import { toast } from "sonner";
 
@@ -18,6 +18,7 @@ import {
   type BootstrapBeginResponse,
 } from "@/lib/api";
 import { useAuth } from "@/lib/auth-context";
+import { Logotype } from "@/components/brand/Logotype";
 
 const SLUG_PATTERN = /^[a-z0-9][a-z0-9-]{0,63}$/;
 
@@ -117,13 +118,7 @@ export default function SetupPage() {
     <div className="relative flex min-h-screen items-center justify-center px-5 py-10">
       <div className="w-full max-w-md rounded-xl border bg-card p-8 shadow-md">
         <Link href="/" className="mb-6 flex items-center gap-2.5">
-          <span
-            className="flex h-7 w-7 items-center justify-center rounded-md text-primary-foreground"
-            style={{ background: "hsl(var(--primary))" }}
-          >
-            <ScanSearch className="h-3.5 w-3.5" />
-          </span>
-          <span className="font-serif text-[15px] font-semibold tracking-tight">GlassBox</span>
+          <Logotype className="h-[22px]" />
         </Link>
 
         {recovery && challenge ? (
@@ -149,7 +144,7 @@ export default function SetupPage() {
           </div>
         ) : challenge ? (
           <>
-            <h1 className="font-serif text-2xl font-semibold tracking-tight">Turn on two-factor</h1>
+            <h1 className="font-heading text-2xl font-semibold tracking-tight">Turn on two-factor</h1>
             <p className="mt-1 text-sm text-muted-foreground">
               Owners sign in with an authenticator app. Add this account to Google Authenticator,
               Authy or 1Password, then enter the current 6-digit code.
@@ -211,7 +206,7 @@ export default function SetupPage() {
           </>
         ) : (
           <>
-            <h1 className="font-serif text-2xl font-semibold tracking-tight">Set up GlassBox</h1>
+            <h1 className="font-heading text-2xl font-semibold tracking-tight">Set up GlassBox</h1>
             <p className="mt-1 text-sm text-muted-foreground">
               Create a workspace and its first owner. You need the setup key this server was started
               with (<span className="font-mono">BOOTSTRAP_SETUP_KEY</span>).

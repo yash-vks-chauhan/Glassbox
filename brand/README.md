@@ -10,8 +10,8 @@ The whole identity is monochrome: white, greys and charcoal, nothing else.
 | | Files | Use it for |
 |---|---|---|
 | **Logotype** (primary logo) | `logotype/glassbox-logotype-charcoal.svg`, `-white.svg`, PNGs at 1200 and 2400 px | Anywhere the name appears as a logo: site header, sign-in page, documents, slides |
-| **Three Panes** (primary mark) | `mark/three-panes/` | App icon, favicon, avatar, the corner of the audit binder, 3D hero |
-| **The Glass Corner** (alternate mark) | `mark/glass-corner/` | The same jobs, when a solid, single-colour mark suits better |
+| **The Glass Corner** (primary mark) | `mark/glass-corner/` | App icon, favicon, avatar, the corner of the audit binder, 3D hero |
+| **Three Panes** (alternate mark) | `mark/three-panes/` | Editorial and motion uses, where its layered glass can be shown large |
 | **3D logotype** | `logotype-3d/` | Large formats only: the website hero, presentations, the audit-binder cover |
 | **Wordmark** (no box) | `wordmark/` | Rare: where the custom "o" can't be used, such as running text in legal copy |
 | **Typeface** | `fonts/instrument-sans/` (SIL Open Font License) | Reference only. Every logo file is outlined and needs no font |
@@ -28,7 +28,7 @@ box: a see-through cube drawn as an outline. The word "Box" contains a box.
 - Minimum size: 72 px wide on screen (the box is still readable at 12 px letter height).
 - Use the logotype or the mark, not both side by side: the logotype already carries the box.
 
-### Three Panes (primary mark)
+### Three Panes (alternate mark)
 
 Three panes of glass, the three visible faces of a cube, each slid toward the near corner. Where two
 panes overlap, the box's edges appear; where all three overlap, the core appears. An answer exists
@@ -48,7 +48,7 @@ only where the sources agree.
 Construction: each pane slides by 18.5% of the cube edge; the two-pane bands are then exactly the
 logotype's box stroke. Don't deepen the slide (past ~25% the outline becomes a six-pointed star).
 
-### The Glass Corner (alternate mark)
+### The Glass Corner (primary mark)
 
 A solid charcoal box whose corner facing you is clear glass. The three front edges run on through
 the glass, so nothing is cut away: you can see in. In the main files the glass facet is a light

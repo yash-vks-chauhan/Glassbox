@@ -149,7 +149,7 @@ export function Topbar() {
           ))}
         </div>
         <div className="lg:hidden">
-          <span className="font-serif text-base font-semibold tracking-tight">
+          <span className="font-heading text-base font-semibold tracking-tight">
             {titleFor(pathname)}
           </span>
         </div>

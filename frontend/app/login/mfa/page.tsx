@@ -3,7 +3,7 @@
 import { FormEvent, Suspense, useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
-import { ArrowLeft, Loader2, ScanSearch, ShieldAlert } from "lucide-react";
+import { ArrowLeft, Loader2, ShieldAlert } from "lucide-react";
 import { toast } from "sonner";
 
 import { Button } from "@/components/ui/button";
@@ -14,6 +14,7 @@ import { useAuth } from "@/lib/auth-context";
 import { useBrowserStorage, writeBrowserStorage } from "@/lib/use-browser-storage";
 import { useIsClient } from "@/lib/use-is-client";
 import { useNow } from "@/lib/use-now";
+import { Logotype } from "@/components/brand/Logotype";
 
 type PendingMfa = {
   email: string;
@@ -106,16 +107,10 @@ function MfaInner() {
       />
       <div className="w-full max-w-md rounded-xl border bg-card p-8 shadow-md">
         <Link href="/" className="mb-6 flex items-center gap-2.5">
-          <span
-            className="flex h-7 w-7 items-center justify-center rounded-md text-primary-foreground"
-            style={{ background: "hsl(var(--primary))" }}
-          >
-            <ScanSearch className="h-3.5 w-3.5" />
-          </span>
-          <span className="font-serif text-[15px] font-semibold tracking-tight">GlassBox</span>
+          <Logotype className="h-[22px]" />
         </Link>
 
-        <h1 className="font-serif text-2xl font-semibold tracking-tight">Two-factor code</h1>
+        <h1 className="font-heading text-2xl font-semibold tracking-tight">Two-factor code</h1>
         <p className="mt-1 text-sm text-muted-foreground">
           Enter the current authenticator code for {pending?.email ?? "your account"}.
         </p>

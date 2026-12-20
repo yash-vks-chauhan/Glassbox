@@ -97,7 +97,7 @@ function AuditReplay({
           <div className="text-[10px] uppercase tracking-[0.18em] text-muted-foreground">
             Decision replay
           </div>
-          <h1 className="font-serif text-2xl font-semibold tracking-tight">{audit.question}</h1>
+          <h1 className="font-heading text-2xl font-semibold tracking-tight">{audit.question}</h1>
           {audit.retrieval_question ? (
             <p className="text-sm text-muted-foreground">
               Follow-up answered as:{" "}

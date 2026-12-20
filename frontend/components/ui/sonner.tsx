@@ -31,15 +31,18 @@ const Toaster = ({ ...props }: ToasterProps) => {
       }}
       style={
         {
-          "--normal-bg": "var(--popover)",
-          "--normal-text": "var(--popover-foreground)",
-          "--normal-border": "var(--border)",
+          // theme tokens are HSL triplets, so wrap them (bare var() here was an invalid colour)
+          "--normal-bg": "hsl(var(--popover))",
+          "--normal-text": "hsl(var(--popover-foreground))",
+          "--normal-border": "hsl(var(--border))",
           "--border-radius": "var(--radius)",
         } as React.CSSProperties
       }
       toastOptions={{
         classNames: {
           toast: "cn-toast",
+          // monochrome toasts; only errors keep a red icon so they still read as errors
+          error: "[&_[data-icon]]:text-destructive",
         },
       }}
       {...props}
